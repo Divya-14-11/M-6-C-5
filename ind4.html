@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>javascript promice</h2>
+    <script>
+
+        function display (message){
+            document.write(message)
+
+        }
+
+        function add (a,b){
+            var sum = a+b
+            display(sum)
+        }
+
+        var mypromise = new Promise(function(myresolve,myreject){
+            var x = 7 
+            if (x==0){
+                myresolve("ok")
+
+            }
+            else{
+                myreject("error")
+            }
+        })
+
+        mypromise.then(function(value){
+            add(5,10)
+        },
+    function(error){
+        add(error)
+    })
+
+    </script>
+    
+</body>
+</html>
